@@ -1,4 +1,4 @@
-# WiDS 5.0
+# WiDS 6.0
 
 ## Can You Beat the House? Blackjack, Betting Strategies and the Mathematics of Casino Games
 
