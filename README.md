@@ -38,6 +38,10 @@ For those who are already proficient in Python and NumPy, you may directly skip 
   - **Resource:** NumPy: The absolute basics for beginners ([numpy.org](https://numpy.org/doc/stable/user/absolute_beginners.html))
   - **Focus on:** Creating arrays, indexing, slicing, boolean masking, and **vectorization** so your simulations run fast without slow Python loops.
 
+- **Git & GitHub - How You'll Get and Save Your Work:**
+  - **Guide:** [`week0/git_basics/README.md`](week0/git_basics/README.md)
+  - **Focus on:** Forking this repo, committing and pushing your work, and pulling in each new week's material.
+
 - **Matplotlib - Our Visualization Tool:**
   - **Tutorial:** ([FreeCodeCamp Tutorial Video](https://www.youtube.com/watch?v=3Xc3CA655Y4))
   - **Resource:** Pyplot Tutorial ([matplotlib.org](https://matplotlib.org/stable/tutorials/pyplot.html))
@@ -46,6 +50,8 @@ For those who are already proficient in Python and NumPy, you may directly skip 
 #### **Part 2: Assignments**
 
 An introductory notebook (`00_python_toolbox.ipynb`) is uploaded in the `week0` directory of this repository. You will simulate fair dice rolls, plot relative frequencies, and observe the Law of Large Numbers in action.
+
+There is also a short Git assignment ([`week0/git_basics/assignment.md`](week0/git_basics/assignment.md)) that sets up the fork you'll use for the rest of the project. **We strongly recommend doing it even if you skip the rest of Week 0.**
 
 #### **Part 3: Submission**
 
